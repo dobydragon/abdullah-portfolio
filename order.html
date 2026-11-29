@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>اطلب مني — خدمات ترجمة وتدقيق وتفريغ وتطبيقات Flutter | عبدالله رأفت</title>
+<meta name="description" content="خدمات بأسعار بداية ووقت تسليم مكتوب: ترجمة إنجليزي وعربي، تدقيق لغوي، تفريغ صوت وفيديو، تحويل PDF إلى Word، إدخال بيانات، سكربتات بايثون، وصف منتجات، سيرة ذاتية، وتطبيقات Flutter. الطلب على واتساب." />
+<meta name="author" content="Abdullah Rafat Sayed Mohammed" />
+<link rel="canonical" href="https://dobydragon.github.io/abdullah-portfolio/order.html" />
+<meta name="theme-color" content="#6d5efc" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="اطلب مني — خدمات عبدالله رأفت" />
+<meta property="og:description" content="ترجمة، تدقيق، تفريغ، تحويل ملفات، إدخال بيانات، سكربتات بايثون، وصف منتجات، سيرة ذاتية، وتطبيقات Flutter — بسعر بداية ووقت تسليم واضح." />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:url" content="https://dobydragon.github.io/abdullah-portfolio/order.html" />
+<meta property="og:image" content="https://dobydragon.github.io/abdullah-portfolio/assets/img/og-image.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png" />
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Sora:wght@700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --violet:#6d5efc; --violet-600:#5a49f0; --violet-400:#8f83ff;
+  --cyan:#22d3ee; --cyan-deep:#06b6d4;
+  --mint:#34d399; --amber:#f5b544; --rose:#fb7185;
+  --ink:#f5f6ff; --text:#e7e9f5; --text-2:#b9bfda; --text-3:#8a90b3;
+  --bg:#0a0b16; --bg-2:#0f1122; --surface:#141733; --surface-2:#1b1f42;
+  --border:#262a52; --border-strong:#343a6e;
+  --grad-brand:linear-gradient(135deg,#6d5efc 0%,#8f5cff 45%,#22d3ee 130%);
+  --grad-accent:linear-gradient(135deg,var(--violet) 0%,var(--cyan) 100%);
+  --grad-text:linear-gradient(120deg,#8f83ff 0%,#22d3ee 60%,#34d399 100%);
+  --grad-hero:radial-gradient(1100px 620px at 18% -8%,rgba(109,94,252,.28),transparent 60%),
+              radial-gradient(900px 520px at 108% 8%,rgba(34,211,238,.18),transparent 55%);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.4);
+  --shadow:0 10px 30px rgba(0,0,0,.42);
+  --shadow-lg:0 30px 70px rgba(0,0,0,.55);
+  --radius-sm:12px; --radius:18px; --radius-lg:26px; --radius-xl:34px;
+  --maxw:1120px; --gap:clamp(1rem,2.5vw,2rem);
+  --font:"Cairo",-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;
+  --display:"Cairo","Sora",var(--font);
+  --wa:#25d366;
+}
+:root[data-theme="light"]{
+  --ink:#0f1230; --text:#242a4a; --text-2:#4a5178; --text-3:#6b7196;
+  --bg:#f6f7fd; --bg-2:#eef0fb; --surface:#ffffff; --surface-2:#f3f4fd;
+  --border:#e4e6f5; --border-strong:#d2d6ee;
+  --grad-hero:radial-gradient(1100px 620px at 18% -8%,rgba(109,94,252,.16),transparent 60%),
+              radial-gradient(900px 520px at 108% 8%,rgba(34,211,238,.14),transparent 55%);
+  --shadow-sm:0 1px 2px rgba(16,24,79,.06),0 1px 3px rgba(16,24,79,.05);
+  --shadow:0 12px 30px rgba(16,24,79,.10);
+  --shadow-lg:0 30px 70px rgba(16,24,79,.16);
+}
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]){
+    --ink:#0f1230; --text:#242a4a; --text-2:#4a5178; --text-3:#6b7196;
+    --bg:#f6f7fd; --bg-2:#eef0fb; --surface:#ffffff; --surface-2:#f3f4fd;
+    --border:#e4e6f5; --border-strong:#d2d6ee;
+    --grad-hero:radial-gradient(1100px 620px at 18% -8%,rgba(109,94,252,.16),transparent 60%),
+                radial-gradient(900px 520px at 108% 8%,rgba(34,211,238,.14),transparent 55%);
+    --shadow-sm:0 1px 2px rgba(16,24,79,.06),0 1px 3px rgba(16,24,79,.05);
+    --shadow:0 12px 30px rgba(16,24,79,.10);
+    --shadow-lg:0 30px 70px rgba(16,24,79,.16);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+body{margin:0;font-family:var(--font);color:var(--text);background:var(--bg);line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:clip;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--display);line-height:1.3;color:var(--ink);font-weight:800;margin:0 0 .5em;letter-spacing:0}
+p{margin:0 0 1em;color:var(--text-2)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(1rem,4vw,2.2rem)}
+.section{padding-block:clamp(2.6rem,6vw,4.6rem);position:relative}
+.section--tint{background:var(--bg-2)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;color:var(--cyan-deep);margin-bottom:.9rem}
+.eyebrow::before{content:"";width:26px;height:2px;background:currentColor;border-radius:2px}
+.section-head{max-width:720px;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head.center .eyebrow{justify-content:center}
+h2.title{font-size:clamp(1.5rem,3.6vw,2.2rem)}
+.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--text-2)}
+.grad{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+/* header */
+.header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.brand{display:flex;align-items:center;gap:.65rem;font-family:var(--display);font-weight:800;color:var(--ink)}
+.brand .mark{width:38px;height:38px;border-radius:11px;background:var(--grad-brand);display:grid;place-items:center;color:#fff;font-weight:800;font-size:.95rem;box-shadow:0 6px 16px rgba(109,94,252,.45);font-family:"Sora",var(--font)}
+.brand small{display:block;font-family:var(--font);font-weight:500;font-size:.72rem;color:var(--text-3)}
+.nav__links{display:flex;align-items:center;gap:.15rem}
+.nav__links a{padding:.45rem .75rem;border-radius:10px;font-weight:600;font-size:.92rem;color:var(--text-2);transition:color .18s,background .18s}
+.nav__links a:hover{color:var(--ink);background:var(--surface-2)}
+.nav__actions{display:flex;align-items:center;gap:.5rem}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;border:1.5px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s,border-color .18s;font-family:var(--font)}
+.btn:active{transform:translateY(1px)}
+.btn--primary{background:var(--grad-accent);color:#08111f;box-shadow:0 10px 26px rgba(109,94,252,.4)}
+.btn--primary:hover{box-shadow:0 16px 38px rgba(34,211,238,.42);transform:translateY(-2px)}
+.btn--ghost{background:transparent;color:var(--text);border-color:var(--border-strong)}
+.btn--ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn--wa{background:var(--wa);color:#062b14;box-shadow:0 12px 30px rgba(37,211,102,.32);font-size:1.05rem;padding:1rem 1.8rem}
+.btn--wa:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(37,211,102,.42)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{padding-top:clamp(2.4rem,7vw,4.4rem);padding-bottom:clamp(2rem,5vw,3.4rem);background:var(--grad-hero);position:relative;overflow:hidden}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.9rem);margin-bottom:.7rem}
+.hero .lead{max-width:62ch;margin-block:.6rem 1.5rem}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .9rem;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:.82rem;font-weight:600;color:var(--text-2);margin-bottom:.9rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.hero__note{margin-top:1.1rem;font-size:.9rem;color:var(--text-3)}
+
+/* services */
+.grid{display:grid;gap:clamp(.9rem,2vw,1.25rem)}
+.svc-grid{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.svc{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.35rem 1.4rem;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--border-strong)}
+.svc h3{font-size:1.06rem;margin-bottom:.35rem}
+.svc p{font-size:.92rem;margin:0 0 1rem;flex:1;line-height:1.75}
+.svc__meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto}
+.pill{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:8px;font-size:.82rem;font-weight:700;border:1px solid var(--border);background:var(--surface-2);color:var(--text)}
+.pill.price{color:#0b1220;background:var(--grad-accent);border-color:transparent}
+.pill.time{color:var(--text-2)}
+:root[data-theme="light"] .pill.time{color:var(--text-2)}
+.svc-note{max-width:760px;margin-top:1.4rem;font-size:.9rem;color:var(--text-3);line-height:1.8}
+
+/* whatsapp block */
+.wa-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:clamp(1.5rem,4vw,2.8rem);box-shadow:var(--shadow);text-align:center}
+.wa-card h2{font-size:clamp(1.4rem,3.4vw,2rem)}
+.wa-card p{max-width:56ch;margin-inline:auto}
+.wa-card .btn--wa{margin-top:.6rem}
+.wa-sub{margin-top:.9rem;font-size:.86rem;color:var(--text-3)}
+
+/* why */
+.why-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.why{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.35rem;display:flex;gap:.8rem;align-items:flex-start}
+.why svg{width:22px;height:22px;color:var(--mint);flex:none;margin-top:.35rem}
+.why b{display:block;font-family:var(--display);color:var(--ink);font-size:.98rem;margin-bottom:.1rem}
+.why span{font-size:.9rem;color:var(--text-2);line-height:1.75}
+
+/* shots */
+.shots{display:flex;gap:clamp(.7rem,2vw,1.2rem);overflow-x:auto;padding-bottom:.6rem;scroll-snap-type:x mandatory}
+.shot{flex:0 0 auto;scroll-snap-align:start;border-radius:22px;background:linear-gradient(160deg,#20244d,#0f1226);padding:7px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.08)}
+.shot img{width:150px;height:auto;border-radius:16px}
+.shots-note{font-size:.86rem;color:var(--text-3);margin-top:.9rem}
+
+/* contact */
+.contact-methods{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.4rem}
+.cm{display:inline-flex;align-items:center;gap:.55rem;padding:.75rem 1.1rem;border-radius:14px;background:var(--surface-2);border:1px solid var(--border);font-weight:600;font-size:.92rem;color:var(--text);transition:transform .18s,border-color .18s}
+.cm:hover{transform:translateY(-2px);border-color:var(--cyan)}
+.cm svg{width:18px;height:18px;color:var(--cyan);flex:none}
+
+/* footer */
+.footer{background:var(--bg-2);border-top:1px solid var(--border);padding-block:2rem}
+.footer__inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
+.footer small{color:var(--text-3);font-size:.82rem}
+.footer a{color:var(--text-2);font-weight:600;font-size:.9rem}
+.footer a:hover{color:var(--cyan)}
+
+/* sticky mobile cta */
+.wa-sticky{display:none}
+@media(max-width:760px){
+  .nav__links{display:none}
+  .brand small{display:none}
+  body{padding-bottom:78px}
+  .wa-sticky{display:block;position:fixed;inset:auto 0 0 0;z-index:120;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--border)}
+  .wa-sticky .btn{width:100%}
+  .hero__cta .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="عبدالله رأفت — الصفحة الرئيسية">
+      <span class="mark">AR</span>
+      <span>عبدالله رأفت<small>مطوّر Flutter</small></span>
+    </a>
+    <nav class="nav__links" aria-label="روابط الصفحة">
+      <a href="#services">الخدمات والأسعار</a>
+      <a href="#why">ليه أنا</a>
+      <a href="#contact">تواصل</a>
+      <a href="index.html#projects">أعمالي</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--wa" href="https://wa.me/201094081241?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%C2%AB%D8%A7%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D9%8A%C2%BB%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88.%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.33a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.5.05-.97.23-3.26-.68-2.76-1.1-4.5-3.94-4.63-4.12-.13-.18-1.1-1.48-1.1-2.82 0-1.34.7-2 .95-2.27.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.27.7 1.16 1.5 1.88 1.03.92 1.9 1.2 2.17 1.34.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.37-.23.62-.14.25.09 1.6.75 1.87.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></svg>
+        واتساب
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="badge"><span class="dot"></span>متاح لطلبات جديدة</span>
+    <h1>ترجمة وتدقيق وتفريغ وتطبيقات Flutter، بسعر تعرفه قبل ما تبدأ.</h1>
+    <p class="lead">أنا عبدالله رأفت، مطوّر Flutter بخبرة أكتر من 3 سنين، بشتغل في ZAD Solutions وبدرّس Flutter في MASA Academy. وجنب تطوير التطبيقات بقدّم خدمات ترجمة وتدقيق وتفريغ وإدخال بيانات — كل خدمة تحت مكتوب معاها سعر البداية ووقت التسليم، قبل ما تدفع أي حاجة.</p>
+    <div class="hero__cta">
+      <a class="btn btn--wa" href="https://wa.me/201094081241?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%C2%AB%D8%A7%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D9%8A%C2%BB%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88.%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.33a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.5.05-.97.23-3.26-.68-2.76-1.1-4.5-3.94-4.63-4.12-.13-.18-1.1-1.48-1.1-2.82 0-1.34.7-2 .95-2.27.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.27.7 1.16 1.5 1.88 1.03.92 1.9 1.2 2.17 1.34.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.37-.23.62-.14.25.09 1.6.75 1.87.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></svg>
+        اطلب على واتساب
+      </a>
+      <a class="btn btn--ghost" href="#services">شوف الخدمات والأسعار</a>
+    </div>
+    <p class="hero__note">مش لازم تكون عارف الشغل هيتقسم إزاي — ابعت اللي عندك وأنا هقولك الخطوات والسعر النهائي.</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section--tint" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">الخدمات والأسعار</span>
+      <h2 class="title">اختار الخدمة، والسعر ووقت التسليم قدامك</h2>
+      <p class="lead">الأسعار دي أسعار بداية لحد الشغل الصغير — الهدف إن أول طلب يبقى سهل عليك. لو الشغل أكبر من الحد المكتوب، بنتفق على السعر قبل ما أبدأ.</p>
+    </div>
+
+    <div class="grid svc-grid">
+      <article class="svc">
+        <h3>ترجمة إنجليزي ↔ عربي</h3>
+        <p>ترجمة 500 كلمة في الاتجاهين، بمراجعة قبل التسليم، وبمصطلحات مناسبة لمجال الشغل.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 250 ج.م</span><span class="pill time">التسليم: 24 ساعة</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>تدقيق لغوي وتحرير</h3>
+        <p>تدقيق 1000 كلمة: إملاء ونحو وعلامات ترقيم، مع تحسين الصياغة من غير ما يتغير المعنى.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 250 ج.م</span><span class="pill time">التسليم: 24 ساعة</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>تفريغ صوت وفيديو إلى نص</h3>
+        <p>تفريغ لحد 10 دقايق صوت أو فيديو، بفواصل زمنية لو محتاجها، وبمراجعة يدوية للنص.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 300 ج.م</span><span class="pill time">التسليم: 48 ساعة</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>تحويل PDF والصور إلى Word</h3>
+        <p>تحويل لحد 10 صفحات مع الحفاظ على التنسيق، والنص يطلع قابل للتعديل مش صورة.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 200 ج.م</span><span class="pill time">التسليم: 24 ساعة</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>إدخال بيانات وتنظيف ملفات Excel</h3>
+        <p>إدخال لحد 200 صف، إزالة التكرار، توحيد صيغ الأرقام والتواريخ، وترتيب الأعمدة.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 300 ج.م</span><span class="pill time">التسليم: 48 ساعة</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>سكربتات بايثون وأتمتة مهام متكررة</h3>
+        <p>سكربت صغير يوفّر عليك شغل يدوي متكرر: ترتيب ملفات، تجميع تقارير، أو تحويل بيانات — مع شرح طريقة التشغيل.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 500 ج.م</span><span class="pill time">التسليم: 2–3 أيام</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>كتابة وصف منتجات</h3>
+        <p>10 أوصاف منتجات بالعربي أو الإنجليزي، جاهزة للنشر على متجرك أو صفحتك.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 250 ج.م</span><span class="pill time">التسليم: 48 ساعة</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>سيرة ذاتية وخطاب تعريفي</h3>
+        <p>سيرة ذاتية منظمة تقرأها أنظمة التوظيف، وخطاب تعريفي مخصص للوظيفة — بالعربي أو الإنجليزي.</p>
+        <div class="svc__meta"><span class="pill price">يبدأ من 300 ج.م</span><span class="pill time">التسليم: 48 ساعة</span></div>
+      </article>
+
+      <article class="svc">
+        <h3>تطبيقات Flutter</h3>
+        <p>تطبيق Android و iOS من كود واحد: واجهات، ربط API أو Firebase، عربي وإنجليزي مع RTL كامل، ونشر على المتاجر.</p>
+        <div class="svc__meta"><span class="pill price">حسب المشروع</span><span class="pill time">التسليم: حسب حجم المشروع</span></div>
+      </article>
+    </div>
+
+    <p class="svc-note">لو الطلب أكبر من الحد المكتوب، السعر والوقت بيتحددوا قبل البدء، وأي تعديلات بنتفق عليها من الأول.</p>
+  </div>
+</section>
+
+<!-- WHATSAPP -->
+<section class="section" id="order">
+  <div class="container">
+    <div class="wa-card">
+      <span class="eyebrow" style="justify-content:center;display:inline-flex">الطلب في خطوة واحدة</span>
+      <h2>ابعتلي على واتساب</h2>
+      <p>اكتب الخدمة اللي محتاجها وحجم الشغل (عدد الكلمات أو الصفحات أو الملفات)، وأنا برد عليك بالسعر النهائي ووقت التسليم. لو مش متأكد إيه اللي محتاجه بالظبط، ابعت الملف أو الصوت وأنا هقولك.</p>
+      <a class="btn btn--wa" href="https://wa.me/201094081241?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%C2%AB%D8%A7%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D9%8A%C2%BB%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88.%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.33a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.5.05-.97.23-3.26-.68-2.76-1.1-4.5-3.94-4.63-4.12-.13-.18-1.1-1.48-1.1-2.82 0-1.34.7-2 .95-2.27.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.27.7 1.16 1.5 1.88 1.03.92 1.9 1.2 2.17 1.34.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.37-.23.62-.14.25.09 1.6.75 1.87.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></svg>
+        افتح واتساب وابعت الطلب
+      </a>
+      <p class="wa-sub">الرقم: 0109 408 1241 — واتساب أو اتصال.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section section--tint" id="why">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">ليه أنا</span>
+      <h2 class="title">حقائق، مش كلام تسويق</h2>
+    </div>
+    <div class="grid why-grid">
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>3+ سنين في Flutter</b><span>تطبيقات منشورة على Google Play و App Store.</span></div>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>شغل إنتاجي في ZAD Solutions</b><span>مطوّر Flutter على تطبيقات مربوطة بباك اند Odoo، بحسابات وصلاحيات وبيانات حقيقية.</span></div>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>بدرّس Flutter في MASA Academy</b><span>يعني بشرح بوضوح، وبكتب كود يقرأه غيري من غير ما يتعذب.</span></div>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>عربي وإنجليزي بجودة واحدة</b><span>اشتغلت على واجهات عربية واتجاه RTL كامل، فالترجمة عندي مش آخر خطوة على السريع.</span></div>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>REST APIs و Firebase</b><span>خبرة في ربط التطبيقات بالباك اند، والخدمات السحابية، ومعالجة الأخطاء والحالات الغريبة.</span></div>
+      </div>
+      <div class="why">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><b>وقت التسليم بيتقال من الأول</b><span>لو حصل أي ظرف بيأثر على الميعاد، بتعرف قبلها مش بعدها. والقاهرة، ومتاح على واتساب.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK SHOTS -->
+<section class="section" id="work">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">من شغلي</span>
+      <h2 class="title">تطبيقات اشتغلت عليها</h2>
+      <p class="lead">شاشات من تطبيق «السويدي صوا» للخدمات الذاتية للموظفين — حضور بالموقع، مرتبات، وبروفايل الموظف.</p>
+    </div>
+    <div class="shots">
+      <div class="shot"><img src="assets/screenshots/sewedy-home.png" alt="شاشة لوحة الموظف" loading="lazy" width="150" /></div>
+      <div class="shot"><img src="assets/screenshots/sewedy-attendance.png" alt="شاشة الحضور والانصراف بالموقع" loading="lazy" width="150" /></div>
+      <div class="shot"><img src="assets/screenshots/sewedy-payroll.png" alt="شاشة المرتبات" loading="lazy" width="150" /></div>
+      <div class="shot"><img src="assets/screenshots/sewedy-profile.png" alt="شاشة بروفايل الموظف" loading="lazy" width="150" /></div>
+    </div>
+    <p class="shots-note">باقي المشاريع والشاشات على <a href="index.html#projects" style="color:var(--cyan);font-weight:700">صفحة الأعمال</a>.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section--tint" id="contact">
+  <div class="container">
+    <div class="wa-card">
+      <span class="eyebrow" style="justify-content:center;display:inline-flex">تواصل</span>
+      <h2>الطلب أو السؤال، الاتنين على نفس الرقم</h2>
+      <p>واتساب أسرع طريقة. ولو الشغل مناسب لمنصة فريلانس، اقدر أشتغل من خلالها كمان.</p>
+      <div class="contact-methods">
+        <a class="cm" href="https://wa.me/201094081241?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%C2%AB%D8%A7%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D9%8A%C2%BB%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88.%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.33a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.5.05-.97.23-3.26-.68-2.76-1.1-4.5-3.94-4.63-4.12-.13-.18-1.1-1.48-1.1-2.82 0-1.34.7-2 .95-2.27.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.27.7 1.16 1.5 1.88 1.03.92 1.9 1.2 2.17 1.34.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.37-.23.62-.14.25.09 1.6.75 1.87.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></svg>
+          واتساب
+        </a>
+        <a class="cm" href="mailto:abdullahrrafat@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          abdullahrrafat@gmail.com
+        </a>
+        <a class="cm" href="https://khamsat.com/user/abdullah_rafaat" target="_blank" rel="noopener">خدماتي على خمسات</a>
+        <a class="cm" href="index.html">البورتفوليو</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <small>© <span id="year">2026</span> عبدالله رأفت سيد محمد · مطوّر Flutter · القاهرة، مصر</small>
+    <a href="index.html">رجوع للبورتفوليو</a>
+  </div>
+</footer>
+
+<div class="wa-sticky">
+  <a class="btn btn--wa" href="https://wa.me/201094081241?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D9%88%D8%B5%D9%84%D8%AA%20%D9%84%D8%B5%D9%81%D8%AD%D8%A9%20%C2%AB%D8%A7%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D9%8A%C2%BB%20%D9%85%D9%86%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88.%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.33a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.1c-.24.68-1.4 1.3-1.94 1.35-.5.05-.97.23-3.26-.68-2.76-1.1-4.5-3.94-4.63-4.12-.13-.18-1.1-1.48-1.1-2.82 0-1.34.7-2 .95-2.27.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.27.7 1.16 1.5 1.88 1.03.92 1.9 1.2 2.17 1.34.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.37-.23.62-.14.25.09 1.6.75 1.87.89.27.14.45.2.52.32.07.11.07.66-.17 1.34Z"/></svg>
+    اطلب على واتساب
+  </a>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var saved=localStorage.getItem('theme');if(saved)root.setAttribute('data-theme',saved)}catch(e){}
+  var y=document.getElementById('year'); if(y) y.textContent=(new Date()).getFullYear();
+})();
+</script>
+</body>
+</html>
